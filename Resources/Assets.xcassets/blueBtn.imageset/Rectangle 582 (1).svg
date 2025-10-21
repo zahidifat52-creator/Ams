@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289" height="54" viewBox="0 0 289 54">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.965" y1="0.167" x2="0.031" y2="0.722" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#2cbeff"/>
+      <stop offset="1" stop-color="#2947d6"/>
+    </linearGradient>
+  </defs>
+  <rect id="Rectangle_582" data-name="Rectangle 582" width="289" height="54" rx="27" opacity="0.8" fill="url(#linear-gradient)"/>
+</svg>

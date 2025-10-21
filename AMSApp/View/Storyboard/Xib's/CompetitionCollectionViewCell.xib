@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="CompetitionCollectionViewCell" id="gTV-IL-0wX" customClass="CompetitionCollectionViewCell" customModule="AMSApp" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="377" height="178"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="377" height="178"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="yellow" translatesAutoresizingMaskIntoConstraints="NO" id="q18-C8-kSg">
+                        <rect key="frame" x="0.0" y="0.0" width="377" height="178"/>
+                    </imageView>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="q18-C8-kSg" secondAttribute="bottom" id="D9U-ZC-fab"/>
+                <constraint firstItem="q18-C8-kSg" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="QFi-ZO-ptq"/>
+                <constraint firstAttribute="trailing" secondItem="q18-C8-kSg" secondAttribute="trailing" id="fOw-0F-Njn"/>
+                <constraint firstItem="q18-C8-kSg" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="oya-0y-mfI"/>
+            </constraints>
+            <size key="customSize" width="377" height="178"/>
+            <connections>
+                <outlet property="backgroundImageView" destination="q18-C8-kSg" id="pAQ-aD-3F8"/>
+            </connections>
+            <point key="canvasLocation" x="214.50381679389312" y="166.90140845070422"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="yellow" width="488" height="290"/>
+    </resources>
+</document>

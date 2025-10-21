@@ -1,0 +1,22 @@
+{
+  "images" : [
+    {
+      "filename" : "sunglasses-emoji-11550170604tdd3hpfdzp.png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "sunglasses-emoji-11550170604tdd3hpfdzp@2x.png",
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

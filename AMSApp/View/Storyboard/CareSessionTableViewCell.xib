@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="CareSessionTableViewCell" rowHeight="187" id="Zv0-Vi-kXA" customClass="CareSessionTableViewCell" customModule="AMSApp" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="382" height="187"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="Zv0-Vi-kXA" id="Pj6-B2-vWE">
+                <rect key="frame" x="0.0" y="0.0" width="382" height="187"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="1v4-rl-4R2">
+                        <rect key="frame" x="16" y="8" width="350" height="171"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Therapy Sessions" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="rfn-PM-l8D">
+                                <rect key="frame" x="16" y="15.999999999999998" width="134" height="19.333333333333329"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="as0-CF-aKp">
+                                <rect key="frame" x="16.000000000000007" y="55.333333333333343" width="116.66666666666669" height="18"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Exercise Count:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="qo0-rt-pNF">
+                                        <rect key="frame" x="0.0" y="0.0" width="82" height="18"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="11"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="05" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="73k-bW-bN5">
+                                        <rect key="frame" x="90" y="2.3333333333333366" width="14.666666666666671" height="13.333333333333336"/>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="11"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="qo0-rt-pNF" firstAttribute="leading" secondItem="as0-CF-aKp" secondAttribute="leading" id="HV9-do-kRP"/>
+                                    <constraint firstAttribute="trailing" secondItem="73k-bW-bN5" secondAttribute="trailing" constant="12" id="MxD-CD-8YS"/>
+                                    <constraint firstAttribute="height" constant="18" id="O16-N3-NG1"/>
+                                    <constraint firstItem="qo0-rt-pNF" firstAttribute="top" secondItem="as0-CF-aKp" secondAttribute="top" id="Os1-Df-Ksu"/>
+                                    <constraint firstAttribute="bottom" secondItem="qo0-rt-pNF" secondAttribute="bottom" id="Sj7-6K-Siv"/>
+                                    <constraint firstItem="73k-bW-bN5" firstAttribute="leading" secondItem="qo0-rt-pNF" secondAttribute="trailing" constant="8" id="gfL-mW-f3f"/>
+                                    <constraint firstItem="73k-bW-bN5" firstAttribute="centerY" secondItem="qo0-rt-pNF" secondAttribute="centerY" id="j4s-z9-erc"/>
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="c1e-0D-EiN">
+                                <rect key="frame" x="16" y="77.333333333333329" width="159.33333333333334" height="13.333333333333329"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Sessional Duration:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GXj-es-9G4">
+                                        <rect key="frame" x="0.0" y="0.0" width="101.33333333333333" height="13.333333333333334"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="11"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="80 min" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="QUY-15-9bG">
+                                        <rect key="frame" x="109.33333333333334" y="0.0" width="38" height="13.333333333333334"/>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="11"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="GXj-es-9G4" firstAttribute="top" secondItem="c1e-0D-EiN" secondAttribute="top" id="5T1-Je-jdA"/>
+                                    <constraint firstAttribute="trailing" secondItem="QUY-15-9bG" secondAttribute="trailing" constant="12" id="UGm-lb-luq"/>
+                                    <constraint firstItem="GXj-es-9G4" firstAttribute="leading" secondItem="c1e-0D-EiN" secondAttribute="leading" id="jrg-3Y-V1F"/>
+                                    <constraint firstItem="QUY-15-9bG" firstAttribute="centerY" secondItem="GXj-es-9G4" secondAttribute="centerY" id="tLH-5z-7og"/>
+                                    <constraint firstItem="QUY-15-9bG" firstAttribute="leading" secondItem="GXj-es-9G4" secondAttribute="trailing" constant="8" id="tqJ-Ka-jTO"/>
+                                    <constraint firstAttribute="bottom" secondItem="GXj-es-9G4" secondAttribute="bottom" id="vnn-52-vLm"/>
+                                </constraints>
+                            </view>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="zi3-of-2dJ">
+                                <rect key="frame" x="259" y="16" width="67" height="65"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="65" id="K37-DW-HI3"/>
+                                    <constraint firstAttribute="width" constant="67" id="zA5-Un-PCb"/>
+                                </constraints>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" title="Enter" image="Clock 1">
+                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </state>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="12"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                        <real key="value" value="1"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                        <color key="value" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" red="0.94117647059999998" green="0.97647058819999999" blue="0.97254901959999995" alpha="1" colorSpace="calibratedRGB"/>
+                        <constraints>
+                            <constraint firstItem="as0-CF-aKp" firstAttribute="top" secondItem="rfn-PM-l8D" secondAttribute="bottom" constant="20" id="4P9-ds-RU8"/>
+                            <constraint firstItem="zi3-of-2dJ" firstAttribute="top" secondItem="1v4-rl-4R2" secondAttribute="top" constant="16" id="Aq9-0S-NJA"/>
+                            <constraint firstItem="c1e-0D-EiN" firstAttribute="top" secondItem="as0-CF-aKp" secondAttribute="bottom" constant="4" id="CZG-8w-Z0y"/>
+                            <constraint firstItem="as0-CF-aKp" firstAttribute="leading" secondItem="rfn-PM-l8D" secondAttribute="leading" id="O7k-gc-75x"/>
+                            <constraint firstItem="rfn-PM-l8D" firstAttribute="top" secondItem="1v4-rl-4R2" secondAttribute="top" constant="16" id="XJQ-Ab-igx"/>
+                            <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="c1e-0D-EiN" secondAttribute="bottom" constant="16" id="YAB-6L-dTP"/>
+                            <constraint firstItem="rfn-PM-l8D" firstAttribute="leading" secondItem="1v4-rl-4R2" secondAttribute="leading" constant="16" id="dbd-Cz-JIz"/>
+                            <constraint firstItem="c1e-0D-EiN" firstAttribute="leading" secondItem="as0-CF-aKp" secondAttribute="leading" id="uUx-pc-8XB"/>
+                            <constraint firstAttribute="trailing" secondItem="zi3-of-2dJ" secondAttribute="trailing" constant="24" id="zyq-hI-Abd"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                <real key="value" value="16"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="clipsToBounds" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="1v4-rl-4R2" firstAttribute="top" secondItem="Pj6-B2-vWE" secondAttribute="top" constant="8" id="4yh-nJ-5Tz"/>
+                    <constraint firstAttribute="trailing" secondItem="1v4-rl-4R2" secondAttribute="trailing" constant="16" id="CNF-si-kDE"/>
+                    <constraint firstAttribute="bottom" secondItem="1v4-rl-4R2" secondAttribute="bottom" constant="8" id="om6-9K-tqG"/>
+                    <constraint firstItem="1v4-rl-4R2" firstAttribute="leading" secondItem="Pj6-B2-vWE" secondAttribute="leading" constant="16" id="xca-Og-Mof"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="H9g-KB-hwD"/>
+            <point key="canvasLocation" x="184.73282442748092" y="189.08450704225353"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="Clock 1" width="67" height="64.5"/>
+    </resources>
+</document>

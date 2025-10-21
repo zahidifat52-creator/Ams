@@ -1,0 +1,22 @@
+{
+  "images" : [
+    {
+      "filename" : "sweaty-face-large-size-of-red-emoji-smile-vector.png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "sweaty-face-large-size-of-red-emoji-smile-vector@2x.png",
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

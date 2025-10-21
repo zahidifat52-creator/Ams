@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="ReportsCollectionViewCell" id="gTV-IL-0wX" customClass="ReportsCollectionViewCell" customModule="AMSApp" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="215" height="87"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="215" height="87"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="TA9-0n-WuF">
+                        <rect key="frame" x="8" y="8" width="199" height="71"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Biochemistry" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="g7Y-PO-uYw">
+                                <rect key="frame" x="8" y="8" width="183" height="55"/>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="10"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="g7Y-PO-uYw" firstAttribute="top" secondItem="TA9-0n-WuF" secondAttribute="top" constant="8" id="OB1-x4-1K7"/>
+                            <constraint firstAttribute="trailing" secondItem="g7Y-PO-uYw" secondAttribute="trailing" constant="8" id="Yb4-JG-wtQ"/>
+                            <constraint firstAttribute="bottom" secondItem="g7Y-PO-uYw" secondAttribute="bottom" constant="8" id="eDv-ug-vtk"/>
+                            <constraint firstItem="g7Y-PO-uYw" firstAttribute="leading" secondItem="TA9-0n-WuF" secondAttribute="leading" constant="8" id="eLm-Yj-AT3"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                <color key="value" red="0.25882352939999997" green="0.25882352939999997" blue="0.25882352939999997" alpha="1" colorSpace="calibratedRGB"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="12"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                <real key="value" value="1"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="TA9-0n-WuF" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="8" id="0JV-79-0Fd"/>
+                <constraint firstAttribute="trailing" secondItem="TA9-0n-WuF" secondAttribute="trailing" constant="8" id="2le-Lt-pHK"/>
+                <constraint firstItem="TA9-0n-WuF" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="8" id="sCj-2N-tLi"/>
+                <constraint firstAttribute="bottom" secondItem="TA9-0n-WuF" secondAttribute="bottom" constant="8" id="sFm-SK-9G8"/>
+            </constraints>
+            <size key="customSize" width="215" height="87"/>
+            <connections>
+                <outlet property="reportTitleLabel" destination="g7Y-PO-uYw" id="kXR-n2-5Fo"/>
+            </connections>
+            <point key="canvasLocation" x="133.58778625954199" y="151.7605633802817"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

@@ -1,0 +1,22 @@
+{
+  "images" : [
+    {
+      "filename" : "top-quality-emoticon-astonished-emoji-shocked-emoticon-with-gasping-face-yellow-face-emoji-popular-element_686498-2729.png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "top-quality-emoticon-astonished-emoji-shocked-emoticon-with-gasping-face-yellow-face-emoji-popular-element_686498-2729@2x.png",
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

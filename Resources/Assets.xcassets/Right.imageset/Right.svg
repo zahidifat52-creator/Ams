@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+  <g id="Right" transform="translate(-342 -81)">
+    <g id="Ellipse_30" data-name="Ellipse 30" transform="translate(342 81)" fill="#fff" stroke="#c7c7c7" stroke-width="1">
+      <circle cx="10" cy="10" r="10" stroke="none"/>
+      <circle cx="10" cy="10" r="9.5" fill="none"/>
+    </g>
+    <path id="Path_3226" data-name="Path 3226" d="M10.767,8.909,8.222,6.364l.727-.727,3.272,3.272L8.949,12.182l-.727-.727Z" transform="translate(342.778 82.091)"/>
+  </g>
+</svg>

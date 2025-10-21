@@ -1,0 +1,15 @@
+{
+  "originHash" : "6138d01414c9b10b4ee1e214bbce54ac0a188941fdc953fb3c0c98f48d02c95f",
+  "pins" : [
+    {
+      "identity" : "dpotpview",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Datt1994/DPOTPView",
+      "state" : {
+        "revision" : "950ecde0feef20f96abdd20a7442aa0ac2461626",
+        "version" : "1.5.12"
+      }
+    }
+  ],
+  "version" : 3
+}

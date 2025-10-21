@@ -1,0 +1,1258 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000D44DCEB008B41B0613BF7E66BFEF3 /* FSCalendarExtensions.h in Headers */ = {isa = PBXBuildFile; fileRef = 0F008DD7346C5C917DA3D7B0490FF963 /* FSCalendarExtensions.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		043DE1B8F40350864C81854D03B4371D /* MBCircularProgressBarLayer.h in Headers */ = {isa = PBXBuildFile; fileRef = 8C9D55204E248C0DCE0D55DEBC86FD68 /* MBCircularProgressBarLayer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		05F532FA152DD2270DBAC7A0C1F2D3D1 /* FSCalendarDelegationFactory.h in Headers */ = {isa = PBXBuildFile; fileRef = BAC83B3CD3FB1EAAF86904EE85869B43 /* FSCalendarDelegationFactory.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0838275DED2B6E1CF7FBA3D845DD0CCB /* FSCalendar.h in Headers */ = {isa = PBXBuildFile; fileRef = CA7FFA41C419CA987F2B8828DCF5E53B /* FSCalendar.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		08C9B1F678123F3F352B3BCE9C85E8A0 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 01FF5CBFDBB86D2F50FA7B1AFDB7ACFD /* UIKit.framework */; };
+		0A3E1F61E0B1AB2178EA93EC2F6118B7 /* Pods-AMSApp-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = EB20772341AB7CA94BFF549CD46A3716 /* Pods-AMSApp-dummy.m */; };
+		162343ACA2E396D6724197D47118CCC4 /* FSCalendarAppearance.h in Headers */ = {isa = PBXBuildFile; fileRef = 04057CCDE588B19C6060B447F22C2D7C /* FSCalendarAppearance.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1954877704153796ACE10675B00AE066 /* MBCircularProgressBarLayer.m in Sources */ = {isa = PBXBuildFile; fileRef = 3AB122AB7E92AFC15FC0945BE04385DC /* MBCircularProgressBarLayer.m */; };
+		1E2BFAD03398629275B8DBBC76EB4594 /* MBCircularProgressBar-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = DBC9ABE2FED5051E6E5206059E527F95 /* MBCircularProgressBar-dummy.m */; };
+		1F814B1D345A50C8073F02515A60CBE5 /* FSCalendar.m in Sources */ = {isa = PBXBuildFile; fileRef = 198BE3ECDF37675A5E3349184D4CA7C5 /* FSCalendar.m */; };
+		434C75A4A2159467ACB996A3FD15441C /* FSCalendarStickyHeader.h in Headers */ = {isa = PBXBuildFile; fileRef = 9112BEBB98A94E949352783B2614AA69 /* FSCalendarStickyHeader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4A426495A41A32682B638DA217C5AA6C /* FSCalendarCalculator.h in Headers */ = {isa = PBXBuildFile; fileRef = 8C2CB5EC64752F11C4B3B694D8410180 /* FSCalendarCalculator.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4FA50E40F1262F5FEC012B9885BF1A8D /* DPOTPView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7D18D1C7FFDAB17184EF9754C6AC26C /* DPOTPView.swift */; };
+		500F7E75C1E816A4B895B24EDFA798B5 /* FSCalendarDelegationFactory.m in Sources */ = {isa = PBXBuildFile; fileRef = C416377958515A0B65BB53C2462A884E /* FSCalendarDelegationFactory.m */; };
+		5091A5C74A855086B523F81ACECFC601 /* MBCircularProgressBarView.m in Sources */ = {isa = PBXBuildFile; fileRef = 0DDB9D73D093A9F09DDE54BD468F4DD8 /* MBCircularProgressBarView.m */; };
+		52E95C161FFAF40F3DF0C8E42DADA94B /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 50DFAF07B8D3C09F2DC367613D981D48 /* Foundation.framework */; };
+		55340BCF33B8C4960B97749F41A92A5B /* FSCalendarCollectionViewLayout.h in Headers */ = {isa = PBXBuildFile; fileRef = A51EBDF304E62CACF6648ED51FA156C3 /* FSCalendarCollectionViewLayout.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5A5494E908F98A08CE83634935C630C6 /* FSCalendarWeekdayView.m in Sources */ = {isa = PBXBuildFile; fileRef = 55C48DCE3307EA26140B12BDF7274BAD /* FSCalendarWeekdayView.m */; };
+		5CA11A81B03956012EB3E4EA4D94C8E1 /* Pods-AMSApp-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 4824137E3B499115810B850BDCC902E4 /* Pods-AMSApp-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		613395F71BE0BBF677E59DAA65241880 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 50DFAF07B8D3C09F2DC367613D981D48 /* Foundation.framework */; };
+		669B397432BC4DB6879567D7DB7D8E01 /* FSCalendarStickyHeader.m in Sources */ = {isa = PBXBuildFile; fileRef = 044DBB2C211D7616B6F0DC71E4E5A405 /* FSCalendarStickyHeader.m */; };
+		76C6A570CB4746211EE6998BDAB9A027 /* FSCalendarDelegationProxy.h in Headers */ = {isa = PBXBuildFile; fileRef = 6CA4FA9E6A3C8A9D5D94247554B55343 /* FSCalendarDelegationProxy.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		81A75502A6D6F196AF52BF0DCB307E6E /* DPOTPView-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = E68CD479B5FDA16C241FB3A9A2D6AC90 /* DPOTPView-dummy.m */; };
+		8A9C98027E0181EC52FD12DD4BDAA648 /* FSCalendar-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 6585DF8EDF9DC71F7E89526FD158407A /* FSCalendar-dummy.m */; };
+		97880A1ACED7504FF19C2F42BCD52492 /* MBCircularProgressBarView.h in Headers */ = {isa = PBXBuildFile; fileRef = 8CC078CD10945488476A54C467BB2A5B /* MBCircularProgressBarView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		99959B8F4BE0EB9FFC913AC9D33B68B5 /* MBCircularProgressBar-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 91C332F5511476F07C5AD41250F85E04 /* MBCircularProgressBar-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9A7285EAD0376F4065B9EB9A4DBA177D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 50DFAF07B8D3C09F2DC367613D981D48 /* Foundation.framework */; };
+		9D9D79F99B4934D22339D9DDBA85525A /* FSCalendarCalculator.m in Sources */ = {isa = PBXBuildFile; fileRef = ECAB6349E27BACAA5D64FA23BA094994 /* FSCalendarCalculator.m */; };
+		A9293CF5203F1BACF05F370D3D6657D8 /* FSCalendarCollectionView.h in Headers */ = {isa = PBXBuildFile; fileRef = 7DE4E006504CC949444AC69C1FA3CA17 /* FSCalendarCollectionView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		AC68D671040EAFFCA2EC112958ED97BC /* FSCalendarHeaderView.h in Headers */ = {isa = PBXBuildFile; fileRef = 113FBC6C041EAEBFCF293DE11E8E616A /* FSCalendarHeaderView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		AD2C81B477D7A614EF62C16ADE1F96EF /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 50DFAF07B8D3C09F2DC367613D981D48 /* Foundation.framework */; };
+		B07B4600046D9F1E42BE6C88A37F1CFF /* FSCalendarCell.h in Headers */ = {isa = PBXBuildFile; fileRef = D10E35FF428FD9E69FE5FE9D904384F5 /* FSCalendarCell.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B0EC58D666D6CE0B2A29596F279D3571 /* FSCalendarHeaderView.m in Sources */ = {isa = PBXBuildFile; fileRef = 1BC71C681BF7E530D9B6B68262179525 /* FSCalendarHeaderView.m */; };
+		B480BFD36FDF0C5AA59F9F179C1E158C /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2A0765A6329CAF23E03B36379324C903 /* QuartzCore.framework */; };
+		BE7EE18E8BF27B122EB6CCB7D35979C3 /* FSCalendarCollectionViewLayout.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B9AD08D24064A43A492A8CA3CBF9CD5 /* FSCalendarCollectionViewLayout.m */; };
+		C057F57EB4E7EB71F014F2D57D184B53 /* FSCalendarWeekdayView.h in Headers */ = {isa = PBXBuildFile; fileRef = 18C45558A55DBEB3721845C4DB812E5D /* FSCalendarWeekdayView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C1EE81D3AFAB3940E34E0F82DE12C05D /* FSCalendarTransitionCoordinator.m in Sources */ = {isa = PBXBuildFile; fileRef = 759BBB4F82CFB6F114110A4B4A1EB473 /* FSCalendarTransitionCoordinator.m */; };
+		CD9B78344B55D3C7D125577D06E81C6D /* FSCalendarConstants.m in Sources */ = {isa = PBXBuildFile; fileRef = CF844570D64A7D7C95C347E0BBD0C943 /* FSCalendarConstants.m */; };
+		CE5010C94EC344848F19B4FFF097B77B /* FSCalendarSeparatorDecorationView.h in Headers */ = {isa = PBXBuildFile; fileRef = 9B11D46C6152326DAF7176F83F58AD14 /* FSCalendarSeparatorDecorationView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D47C2B3115D5C23522BDAE95C0662EF6 /* MBCircularProgressBar-MBCircularProgressBar in Resources */ = {isa = PBXBuildFile; fileRef = 7CB12AE789452060456EBCEC68360820 /* MBCircularProgressBar-MBCircularProgressBar */; };
+		D66A459B1E401B4074ED72B9E442AD10 /* FSCalendarCollectionView.m in Sources */ = {isa = PBXBuildFile; fileRef = E92C7ED92541B682F4ABD31E2770572E /* FSCalendarCollectionView.m */; };
+		D7AF879DFC54E0D515F873E9C4C36F45 /* FSCalendarDelegationProxy.m in Sources */ = {isa = PBXBuildFile; fileRef = 89B6F36C3B3249B16F8F3297109636AA /* FSCalendarDelegationProxy.m */; };
+		D990ACDD9A1D098917CB7112AF4F18BF /* FSCalendarConstants.h in Headers */ = {isa = PBXBuildFile; fileRef = 07A03EF19ABD440AA11AB9DE46F8D625 /* FSCalendarConstants.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DB2714819C59E6421008EECDD1DB900C /* FSCalendarCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 6FA9A8BAA6BBB21B7CD64D996708A0FB /* FSCalendarCell.m */; };
+		E1AC711057871AC3DED7475E3BAA7FBE /* FSCalendarDynamicHeader.h in Headers */ = {isa = PBXBuildFile; fileRef = 520B9C563EDA3720BB6FEE92A41544AD /* FSCalendarDynamicHeader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E40FC0107AA1F6ABD26F7BA882CDC66C /* FSCalendarSeparatorDecorationView.m in Sources */ = {isa = PBXBuildFile; fileRef = E9AD1CA94F8C91661E26F096BE81467C /* FSCalendarSeparatorDecorationView.m */; };
+		ED52AD75E46E9BB7ABAEAAB5334E8211 /* FSCalendarAppearance.m in Sources */ = {isa = PBXBuildFile; fileRef = 6798729A335B187A12FA34726FAF3E30 /* FSCalendarAppearance.m */; };
+		F07ADDF878459E91D34D6AB2A07E07B0 /* FSCalendarTransitionCoordinator.h in Headers */ = {isa = PBXBuildFile; fileRef = FC8983614D0FBD51E318C92977A498CE /* FSCalendarTransitionCoordinator.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F0CD600DEF12E158386A3B925634E21D /* DPOTPView-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 430DDA00B40A595BB89DEC2FC122DF4E /* DPOTPView-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F58A90100B69314E2E03EC8DA445D863 /* FSCalendar-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = AFA6E7826DD8F1C02AE0A5E7864AF844 /* FSCalendar-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F976BBE253E8980BD168712123B081BE /* example.png in Resources */ = {isa = PBXBuildFile; fileRef = 81911298E86CB76311ECE7ED2D4F4198 /* example.png */; };
+		FB5F54FE6958D1EE67D0099F17E21D2D /* FSCalendarExtensions.m in Sources */ = {isa = PBXBuildFile; fileRef = E2C1D1E151974A0DCE9D3C87B5B6D31F /* FSCalendarExtensions.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1B8497CD505E53663BC6BE35C568D7BA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 46FA1E1D7ABC29B96888E2D9085D474F;
+			remoteInfo = MBCircularProgressBar;
+		};
+		26F1E80D6E8CAFDA3D1F7A1F50B11FB3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8BA5E348E64AFAB335EC680A67122E64;
+			remoteInfo = "MBCircularProgressBar-MBCircularProgressBar";
+		};
+		577D7555DD8CA95708C3AE6C6012B3AA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 13285D54682BEAD805960F9E6EEB9949;
+			remoteInfo = FSCalendar;
+		};
+		667FAC92F187393CAA545B164E569000 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4B730400C1B65202BFB836939BEA1EB7;
+			remoteInfo = DPOTPView;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		01FF5CBFDBB86D2F50FA7B1AFDB7ACFD /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/UIKit.framework; sourceTree = DEVELOPER_DIR; };
+		04057CCDE588B19C6060B447F22C2D7C /* FSCalendarAppearance.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FSCalendarAppearance.h; path = FSCalendar/FSCalendarAppearance.h; sourceTree = "<group>"; };
+		044DBB2C211D7616B6F0DC71E4E5A405 /* FSCalendarStickyHeader.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FSCalendarStickyHeader.m; path = FSCalendar/FSCalendarStickyHeader.m; sourceTree = "<group>"; };
+		07A03EF19ABD440AA11AB9DE46F8D625 /* FSCalendarConstants.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FSCalendarConstants.h; path = FSCalendar/FSCalendarConstants.h; sourceTree = "<group>"; };
+		0CBC23AD0BF9D7A9F9C5074577C9FB71 /* MBCircularProgressBar-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MBCircularProgressBar-prefix.pch"; sourceTree = "<group>"; };
+		0DDB9D73D093A9F09DDE54BD468F4DD8 /* MBCircularProgressBarView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MBCircularProgressBarView.m; path = Pod/Classes/MBCircularProgressBarView.m; sourceTree = "<group>"; };
+		0F008DD7346C5C917DA3D7B0490FF963 /* FSCalendarExtensions.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FSCalendarExtensions.h; path = FSCalendar/FSCalendarExtensions.h; sourceTree = "<group>"; };
+		113FBC6C041EAEBFCF293DE11E8E616A /* FSCalendarHeaderView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FSCalendarHeaderView.h; path = FSCalendar/FSCalendarHeaderView.h; sourceTree = "<group>"; };
+		18C45558A55DBEB3721845C4DB812E5D /* FSCalendarWeekdayView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FSCalendarWeekdayView.h; path = FSCalendar/FSCalendarWeekdayView.h; sourceTree = "<group>"; };
+		198BE3ECDF37675A5E3349184D4CA7C5 /* FSCalendar.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FSCalendar.m; path = FSCalendar/FSCalendar.m; sourceTree = "<group>"; };
+		19C669D141B514796B8160198B43165B /* DPOTPView.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = DPOTPView.debug.xcconfig; sourceTree = "<group>"; };
+		1B9AD08D24064A43A492A8CA3CBF9CD5 /* FSCalendarCollectionViewLayout.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FSCalendarCollectionViewLayout.m; path = FSCalendar/FSCalendarCollectionViewLayout.m; sourceTree = "<group>"; };
+		1BC71C681BF7E530D9B6B68262179525 /* FSCalendarHeaderView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FSCalendarHeaderView.m; path = FSCalendar/FSCalendarHeaderView.m; sourceTree = "<group>"; };
+		27E7A8A9B2556ED653B7B68B260356FB /* Pods-AMSApp-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-AMSApp-Info.plist"; sourceTree = "<group>"; };
+		2A0765A6329CAF23E03B36379324C903 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/QuartzCore.framework; sourceTree = DEVELOPER_DIR; };
+		2AD1F8E0364B417D14305C9735C3A918 /* ResourceBundle-MBCircularProgressBar-MBCircularProgressBar-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-MBCircularProgressBar-MBCircularProgressBar-Info.plist"; sourceTree = "<group>"; };
+		2F402A4BDFC3BBC8FA912A82BF2B4380 /* MBCircularProgressBar-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "MBCircularProgressBar-Info.plist"; sourceTree = "<group>"; };
+		308C56EFFB2B4D10E99010E7CDA4F603 /* FSCalendar-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "FSCalendar-Info.plist"; sourceTree = "<group>"; };
+		319EA2405FF18B415FFC0FFF3B780C4C /* FSCalendar.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = FSCalendar.release.xcconfig; sourceTree = "<group>"; };
+		31B2C91F1B3F39EEA76665EAB46CF242 /* FSCalendar-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "FSCalendar-prefix.pch"; sourceTree = "<group>"; };
+		360C7F114138155B31B34C7D1E752C78 /* Pods-AMSApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-AMSApp.debug.xcconfig"; sourceTree = "<group>"; };
+		3AB122AB7E92AFC15FC0945BE04385DC /* MBCircularProgressBarLayer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MBCircularProgressBarLayer.m; path = Pod/Classes/MBCircularProgressBarLayer.m; sourceTree = "<group>"; };
+		430DDA00B40A595BB89DEC2FC122DF4E /* DPOTPView-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "DPOTPView-umbrella.h"; sourceTree = "<group>"; };
+		4824137E3B499115810B850BDCC902E4 /* Pods-AMSApp-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-AMSApp-umbrella.h"; sourceTree = "<group>"; };
+		4B9D891AA3375F3FF8DC82057F43A743 /* MBCircularProgressBar.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MBCircularProgressBar.debug.xcconfig; sourceTree = "<group>"; };
+		50DFAF07B8D3C09F2DC367613D981D48 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		520B9C563EDA3720BB6FEE92A41544AD /* FSCalendarDynamicHeader.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FSCalendarDynamicHeader.h; path = FSCalendar/FSCalendarDynamicHeader.h; sourceTree = "<group>"; };
+		53C0791B97BECDC7DC2A21517DB44FC3 /* Pods-AMSApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-AMSApp.release.xcconfig"; sourceTree = "<group>"; };
+		55C48DCE3307EA26140B12BDF7274BAD /* FSCalendarWeekdayView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FSCalendarWeekdayView.m; path = FSCalendar/FSCalendarWeekdayView.m; sourceTree = "<group>"; };
+		564E912BE1228FC0221DBC3A480362C9 /* DPOTPView.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = DPOTPView.modulemap; sourceTree = "<group>"; };
+		640B2CA36D53D84D0129B12A7FAC2E0B /* MBCircularProgressBar */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = MBCircularProgressBar; path = MBCircularProgressBar.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		64A9FABB27CD50E6A46B6953844CF009 /* Pods-AMSApp */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-AMSApp"; path = Pods_AMSApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		6585DF8EDF9DC71F7E89526FD158407A /* FSCalendar-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "FSCalendar-dummy.m"; sourceTree = "<group>"; };
+		6798729A335B187A12FA34726FAF3E30 /* FSCalendarAppearance.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FSCalendarAppearance.m; path = FSCalendar/FSCalendarAppearance.m; sourceTree = "<group>"; };
+		6CA4FA9E6A3C8A9D5D94247554B55343 /* FSCalendarDelegationProxy.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FSCalendarDelegationProxy.h; path = FSCalendar/FSCalendarDelegationProxy.h; sourceTree = "<group>"; };
+		6FA9A8BAA6BBB21B7CD64D996708A0FB /* FSCalendarCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FSCalendarCell.m; path = FSCalendar/FSCalendarCell.m; sourceTree = "<group>"; };
+		759BBB4F82CFB6F114110A4B4A1EB473 /* FSCalendarTransitionCoordinator.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FSCalendarTransitionCoordinator.m; path = FSCalendar/FSCalendarTransitionCoordinator.m; sourceTree = "<group>"; };
+		7CB12AE789452060456EBCEC68360820 /* MBCircularProgressBar-MBCircularProgressBar */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "MBCircularProgressBar-MBCircularProgressBar"; path = MBCircularProgressBar.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		7DE4E006504CC949444AC69C1FA3CA17 /* FSCalendarCollectionView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FSCalendarCollectionView.h; path = FSCalendar/FSCalendarCollectionView.h; sourceTree = "<group>"; };
+		81911298E86CB76311ECE7ED2D4F4198 /* example.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = example.png; path = Pod/Assets/example.png; sourceTree = "<group>"; };
+		89B6F36C3B3249B16F8F3297109636AA /* FSCalendarDelegationProxy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FSCalendarDelegationProxy.m; path = FSCalendar/FSCalendarDelegationProxy.m; sourceTree = "<group>"; };
+		8C2CB5EC64752F11C4B3B694D8410180 /* FSCalendarCalculator.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FSCalendarCalculator.h; path = FSCalendar/FSCalendarCalculator.h; sourceTree = "<group>"; };
+		8C9D55204E248C0DCE0D55DEBC86FD68 /* MBCircularProgressBarLayer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MBCircularProgressBarLayer.h; path = Pod/Classes/MBCircularProgressBarLayer.h; sourceTree = "<group>"; };
+		8CC078CD10945488476A54C467BB2A5B /* MBCircularProgressBarView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MBCircularProgressBarView.h; path = Pod/Classes/MBCircularProgressBarView.h; sourceTree = "<group>"; };
+		9112BEBB98A94E949352783B2614AA69 /* FSCalendarStickyHeader.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FSCalendarStickyHeader.h; path = FSCalendar/FSCalendarStickyHeader.h; sourceTree = "<group>"; };
+		91C332F5511476F07C5AD41250F85E04 /* MBCircularProgressBar-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MBCircularProgressBar-umbrella.h"; sourceTree = "<group>"; };
+		95209B8BB966524BC76543F99C75F5FE /* FSCalendar */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = FSCalendar; path = FSCalendar.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9A1208886D528480ADBD86F268D1BDB9 /* Pods-AMSApp.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-AMSApp.modulemap"; sourceTree = "<group>"; };
+		9B11D46C6152326DAF7176F83F58AD14 /* FSCalendarSeparatorDecorationView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FSCalendarSeparatorDecorationView.h; path = FSCalendar/FSCalendarSeparatorDecorationView.h; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A51EBDF304E62CACF6648ED51FA156C3 /* FSCalendarCollectionViewLayout.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FSCalendarCollectionViewLayout.h; path = FSCalendar/FSCalendarCollectionViewLayout.h; sourceTree = "<group>"; };
+		A58101CB144BF8F858F8CE9C6018B070 /* MBCircularProgressBar.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = MBCircularProgressBar.modulemap; sourceTree = "<group>"; };
+		A5DFA448D8EE0AF1C4E3D72FFB53806F /* Pods-AMSApp-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-AMSApp-frameworks.sh"; sourceTree = "<group>"; };
+		A5E956D1EFAA80992650D5B41FDBEFEB /* FSCalendar.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = FSCalendar.debug.xcconfig; sourceTree = "<group>"; };
+		A8534E53D340F77A62683819DA7B78E9 /* DPOTPView-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "DPOTPView-Info.plist"; sourceTree = "<group>"; };
+		AFA6E7826DD8F1C02AE0A5E7864AF844 /* FSCalendar-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "FSCalendar-umbrella.h"; sourceTree = "<group>"; };
+		B0B6A015CE04BAD46132D57A426FCBB1 /* FSCalendar.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = FSCalendar.modulemap; sourceTree = "<group>"; };
+		BAC83B3CD3FB1EAAF86904EE85869B43 /* FSCalendarDelegationFactory.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FSCalendarDelegationFactory.h; path = FSCalendar/FSCalendarDelegationFactory.h; sourceTree = "<group>"; };
+		C416377958515A0B65BB53C2462A884E /* FSCalendarDelegationFactory.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FSCalendarDelegationFactory.m; path = FSCalendar/FSCalendarDelegationFactory.m; sourceTree = "<group>"; };
+		C6E0B071E5D3F2132C0A5D7DF7E237E8 /* Pods-AMSApp-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-AMSApp-acknowledgements.markdown"; sourceTree = "<group>"; };
+		C8D979827ECDC6EA4646A614465B50FD /* MBCircularProgressBar.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MBCircularProgressBar.release.xcconfig; sourceTree = "<group>"; };
+		CA7FFA41C419CA987F2B8828DCF5E53B /* FSCalendar.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FSCalendar.h; path = FSCalendar/FSCalendar.h; sourceTree = "<group>"; };
+		CB5D072367029B935757294CFB44C9F4 /* Pods-AMSApp-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-AMSApp-acknowledgements.plist"; sourceTree = "<group>"; };
+		CF844570D64A7D7C95C347E0BBD0C943 /* FSCalendarConstants.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FSCalendarConstants.m; path = FSCalendar/FSCalendarConstants.m; sourceTree = "<group>"; };
+		D10E35FF428FD9E69FE5FE9D904384F5 /* FSCalendarCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FSCalendarCell.h; path = FSCalendar/FSCalendarCell.h; sourceTree = "<group>"; };
+		D6284A68390D2FC2B558D9B2B3EE8C67 /* DPOTPView */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = DPOTPView; path = DPOTPView.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		DBC9ABE2FED5051E6E5206059E527F95 /* MBCircularProgressBar-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "MBCircularProgressBar-dummy.m"; sourceTree = "<group>"; };
+		E2C1D1E151974A0DCE9D3C87B5B6D31F /* FSCalendarExtensions.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FSCalendarExtensions.m; path = FSCalendar/FSCalendarExtensions.m; sourceTree = "<group>"; };
+		E68CD479B5FDA16C241FB3A9A2D6AC90 /* DPOTPView-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "DPOTPView-dummy.m"; sourceTree = "<group>"; };
+		E82AF6467EF85C8E4E810EA1C5000BEF /* DPOTPView.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = DPOTPView.release.xcconfig; sourceTree = "<group>"; };
+		E92C7ED92541B682F4ABD31E2770572E /* FSCalendarCollectionView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FSCalendarCollectionView.m; path = FSCalendar/FSCalendarCollectionView.m; sourceTree = "<group>"; };
+		E9AD1CA94F8C91661E26F096BE81467C /* FSCalendarSeparatorDecorationView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FSCalendarSeparatorDecorationView.m; path = FSCalendar/FSCalendarSeparatorDecorationView.m; sourceTree = "<group>"; };
+		EB20772341AB7CA94BFF549CD46A3716 /* Pods-AMSApp-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-AMSApp-dummy.m"; sourceTree = "<group>"; };
+		ECAB6349E27BACAA5D64FA23BA094994 /* FSCalendarCalculator.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FSCalendarCalculator.m; path = FSCalendar/FSCalendarCalculator.m; sourceTree = "<group>"; };
+		F4409F3C683F2515C8902D69EC633CFF /* DPOTPView-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "DPOTPView-prefix.pch"; sourceTree = "<group>"; };
+		F7D18D1C7FFDAB17184EF9754C6AC26C /* DPOTPView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DPOTPView.swift; path = DPOTPView/DPOTPView/DPOTPView/DPOTPView.swift; sourceTree = "<group>"; };
+		FC8983614D0FBD51E318C92977A498CE /* FSCalendarTransitionCoordinator.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FSCalendarTransitionCoordinator.h; path = FSCalendar/FSCalendarTransitionCoordinator.h; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		396A43129C9F6D148ED6ACDE630E28F2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4C765D70935D467A3FCB68DDB4838E94 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A7285EAD0376F4065B9EB9A4DBA177D /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FBBA9494838D7E009C58F8B6BF8B8FC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AD2C81B477D7A614EF62C16ADE1F96EF /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		98306141631184489CBBC56BFB11AA1B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				613395F71BE0BBF677E59DAA65241880 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD24804345EC3B68AFEEB5B23C59EF73 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				52E95C161FFAF40F3DF0C8E42DADA94B /* Foundation.framework in Frameworks */,
+				B480BFD36FDF0C5AA59F9F179C1E158C /* QuartzCore.framework in Frameworks */,
+				08C9B1F678123F3F352B3BCE9C85E8A0 /* UIKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		03C5C200A0787E300053CFA8F53CA094 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F7C8C0469568314FDEF0141530E6D34C /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		451D65E14556D053968041B544EB5F07 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				A58101CB144BF8F858F8CE9C6018B070 /* MBCircularProgressBar.modulemap */,
+				DBC9ABE2FED5051E6E5206059E527F95 /* MBCircularProgressBar-dummy.m */,
+				2F402A4BDFC3BBC8FA912A82BF2B4380 /* MBCircularProgressBar-Info.plist */,
+				0CBC23AD0BF9D7A9F9C5074577C9FB71 /* MBCircularProgressBar-prefix.pch */,
+				91C332F5511476F07C5AD41250F85E04 /* MBCircularProgressBar-umbrella.h */,
+				4B9D891AA3375F3FF8DC82057F43A743 /* MBCircularProgressBar.debug.xcconfig */,
+				C8D979827ECDC6EA4646A614465B50FD /* MBCircularProgressBar.release.xcconfig */,
+				2AD1F8E0364B417D14305C9735C3A918 /* ResourceBundle-MBCircularProgressBar-MBCircularProgressBar-Info.plist */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/MBCircularProgressBar";
+			sourceTree = "<group>";
+		};
+		54E1BAC91BC6B3DF7B1BA817588137D7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D6284A68390D2FC2B558D9B2B3EE8C67 /* DPOTPView */,
+				95209B8BB966524BC76543F99C75F5FE /* FSCalendar */,
+				640B2CA36D53D84D0129B12A7FAC2E0B /* MBCircularProgressBar */,
+				7CB12AE789452060456EBCEC68360820 /* MBCircularProgressBar-MBCircularProgressBar */,
+				64A9FABB27CD50E6A46B6953844CF009 /* Pods-AMSApp */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		62AD4689303804E470F0864AABED57F6 /* Pods-AMSApp */ = {
+			isa = PBXGroup;
+			children = (
+				9A1208886D528480ADBD86F268D1BDB9 /* Pods-AMSApp.modulemap */,
+				C6E0B071E5D3F2132C0A5D7DF7E237E8 /* Pods-AMSApp-acknowledgements.markdown */,
+				CB5D072367029B935757294CFB44C9F4 /* Pods-AMSApp-acknowledgements.plist */,
+				EB20772341AB7CA94BFF549CD46A3716 /* Pods-AMSApp-dummy.m */,
+				A5DFA448D8EE0AF1C4E3D72FFB53806F /* Pods-AMSApp-frameworks.sh */,
+				27E7A8A9B2556ED653B7B68B260356FB /* Pods-AMSApp-Info.plist */,
+				4824137E3B499115810B850BDCC902E4 /* Pods-AMSApp-umbrella.h */,
+				360C7F114138155B31B34C7D1E752C78 /* Pods-AMSApp.debug.xcconfig */,
+				53C0791B97BECDC7DC2A21517DB44FC3 /* Pods-AMSApp.release.xcconfig */,
+			);
+			name = "Pods-AMSApp";
+			path = "Target Support Files/Pods-AMSApp";
+			sourceTree = "<group>";
+		};
+		63527CC4E3930BDDE732DE061A9B797D /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				564E912BE1228FC0221DBC3A480362C9 /* DPOTPView.modulemap */,
+				E68CD479B5FDA16C241FB3A9A2D6AC90 /* DPOTPView-dummy.m */,
+				A8534E53D340F77A62683819DA7B78E9 /* DPOTPView-Info.plist */,
+				F4409F3C683F2515C8902D69EC633CFF /* DPOTPView-prefix.pch */,
+				430DDA00B40A595BB89DEC2FC122DF4E /* DPOTPView-umbrella.h */,
+				19C669D141B514796B8160198B43165B /* DPOTPView.debug.xcconfig */,
+				E82AF6467EF85C8E4E810EA1C5000BEF /* DPOTPView.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/DPOTPView";
+			sourceTree = "<group>";
+		};
+		644167BC75D51955D843202F63D3A71E /* MBCircularProgressBar */ = {
+			isa = PBXGroup;
+			children = (
+				8C9D55204E248C0DCE0D55DEBC86FD68 /* MBCircularProgressBarLayer.h */,
+				3AB122AB7E92AFC15FC0945BE04385DC /* MBCircularProgressBarLayer.m */,
+				8CC078CD10945488476A54C467BB2A5B /* MBCircularProgressBarView.h */,
+				0DDB9D73D093A9F09DDE54BD468F4DD8 /* MBCircularProgressBarView.m */,
+				FBDA195AEAEEF6D2D035E9DD57C16B1C /* Resources */,
+				451D65E14556D053968041B544EB5F07 /* Support Files */,
+			);
+			name = MBCircularProgressBar;
+			path = MBCircularProgressBar;
+			sourceTree = "<group>";
+		};
+		965527CAAEECA1590F54466612D9CAB0 /* FSCalendar */ = {
+			isa = PBXGroup;
+			children = (
+				CA7FFA41C419CA987F2B8828DCF5E53B /* FSCalendar.h */,
+				198BE3ECDF37675A5E3349184D4CA7C5 /* FSCalendar.m */,
+				04057CCDE588B19C6060B447F22C2D7C /* FSCalendarAppearance.h */,
+				6798729A335B187A12FA34726FAF3E30 /* FSCalendarAppearance.m */,
+				8C2CB5EC64752F11C4B3B694D8410180 /* FSCalendarCalculator.h */,
+				ECAB6349E27BACAA5D64FA23BA094994 /* FSCalendarCalculator.m */,
+				D10E35FF428FD9E69FE5FE9D904384F5 /* FSCalendarCell.h */,
+				6FA9A8BAA6BBB21B7CD64D996708A0FB /* FSCalendarCell.m */,
+				7DE4E006504CC949444AC69C1FA3CA17 /* FSCalendarCollectionView.h */,
+				E92C7ED92541B682F4ABD31E2770572E /* FSCalendarCollectionView.m */,
+				A51EBDF304E62CACF6648ED51FA156C3 /* FSCalendarCollectionViewLayout.h */,
+				1B9AD08D24064A43A492A8CA3CBF9CD5 /* FSCalendarCollectionViewLayout.m */,
+				07A03EF19ABD440AA11AB9DE46F8D625 /* FSCalendarConstants.h */,
+				CF844570D64A7D7C95C347E0BBD0C943 /* FSCalendarConstants.m */,
+				BAC83B3CD3FB1EAAF86904EE85869B43 /* FSCalendarDelegationFactory.h */,
+				C416377958515A0B65BB53C2462A884E /* FSCalendarDelegationFactory.m */,
+				6CA4FA9E6A3C8A9D5D94247554B55343 /* FSCalendarDelegationProxy.h */,
+				89B6F36C3B3249B16F8F3297109636AA /* FSCalendarDelegationProxy.m */,
+				520B9C563EDA3720BB6FEE92A41544AD /* FSCalendarDynamicHeader.h */,
+				0F008DD7346C5C917DA3D7B0490FF963 /* FSCalendarExtensions.h */,
+				E2C1D1E151974A0DCE9D3C87B5B6D31F /* FSCalendarExtensions.m */,
+				113FBC6C041EAEBFCF293DE11E8E616A /* FSCalendarHeaderView.h */,
+				1BC71C681BF7E530D9B6B68262179525 /* FSCalendarHeaderView.m */,
+				9B11D46C6152326DAF7176F83F58AD14 /* FSCalendarSeparatorDecorationView.h */,
+				E9AD1CA94F8C91661E26F096BE81467C /* FSCalendarSeparatorDecorationView.m */,
+				9112BEBB98A94E949352783B2614AA69 /* FSCalendarStickyHeader.h */,
+				044DBB2C211D7616B6F0DC71E4E5A405 /* FSCalendarStickyHeader.m */,
+				FC8983614D0FBD51E318C92977A498CE /* FSCalendarTransitionCoordinator.h */,
+				759BBB4F82CFB6F114110A4B4A1EB473 /* FSCalendarTransitionCoordinator.m */,
+				18C45558A55DBEB3721845C4DB812E5D /* FSCalendarWeekdayView.h */,
+				55C48DCE3307EA26140B12BDF7274BAD /* FSCalendarWeekdayView.m */,
+				FDB625E93423DC634573A3778E720502 /* Support Files */,
+			);
+			name = FSCalendar;
+			path = FSCalendar;
+			sourceTree = "<group>";
+		};
+		9BAEF666C8A5A607EE26092FD83ED7C8 /* DPOTPView */ = {
+			isa = PBXGroup;
+			children = (
+				F7D18D1C7FFDAB17184EF9754C6AC26C /* DPOTPView.swift */,
+				63527CC4E3930BDDE732DE061A9B797D /* Support Files */,
+			);
+			name = DPOTPView;
+			path = DPOTPView;
+			sourceTree = "<group>";
+		};
+		9EE69941EC0F2DCE84B232BDF55EB9A4 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				9BAEF666C8A5A607EE26092FD83ED7C8 /* DPOTPView */,
+				965527CAAEECA1590F54466612D9CAB0 /* FSCalendar */,
+				644167BC75D51955D843202F63D3A71E /* MBCircularProgressBar */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		A8D0540B1647001CBA7EEB4953E926A3 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				62AD4689303804E470F0864AABED57F6 /* Pods-AMSApp */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				03C5C200A0787E300053CFA8F53CA094 /* Frameworks */,
+				9EE69941EC0F2DCE84B232BDF55EB9A4 /* Pods */,
+				54E1BAC91BC6B3DF7B1BA817588137D7 /* Products */,
+				A8D0540B1647001CBA7EEB4953E926A3 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		F7C8C0469568314FDEF0141530E6D34C /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				50DFAF07B8D3C09F2DC367613D981D48 /* Foundation.framework */,
+				2A0765A6329CAF23E03B36379324C903 /* QuartzCore.framework */,
+				01FF5CBFDBB86D2F50FA7B1AFDB7ACFD /* UIKit.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		FBDA195AEAEEF6D2D035E9DD57C16B1C /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				81911298E86CB76311ECE7ED2D4F4198 /* example.png */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		FDB625E93423DC634573A3778E720502 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				B0B6A015CE04BAD46132D57A426FCBB1 /* FSCalendar.modulemap */,
+				6585DF8EDF9DC71F7E89526FD158407A /* FSCalendar-dummy.m */,
+				308C56EFFB2B4D10E99010E7CDA4F603 /* FSCalendar-Info.plist */,
+				31B2C91F1B3F39EEA76665EAB46CF242 /* FSCalendar-prefix.pch */,
+				AFA6E7826DD8F1C02AE0A5E7864AF844 /* FSCalendar-umbrella.h */,
+				A5E956D1EFAA80992650D5B41FDBEFEB /* FSCalendar.debug.xcconfig */,
+				319EA2405FF18B415FFC0FFF3B780C4C /* FSCalendar.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/FSCalendar";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		44F80B879D2010B178D16C0910045066 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99959B8F4BE0EB9FFC913AC9D33B68B5 /* MBCircularProgressBar-umbrella.h in Headers */,
+				043DE1B8F40350864C81854D03B4371D /* MBCircularProgressBarLayer.h in Headers */,
+				97880A1ACED7504FF19C2F42BCD52492 /* MBCircularProgressBarView.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		942A8198F3EFCAB8D31A31CEC364A3E3 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5CA11A81B03956012EB3E4EA4D94C8E1 /* Pods-AMSApp-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DBF42DBC9CB7B5ACB8B982844E204181 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0838275DED2B6E1CF7FBA3D845DD0CCB /* FSCalendar.h in Headers */,
+				F58A90100B69314E2E03EC8DA445D863 /* FSCalendar-umbrella.h in Headers */,
+				162343ACA2E396D6724197D47118CCC4 /* FSCalendarAppearance.h in Headers */,
+				4A426495A41A32682B638DA217C5AA6C /* FSCalendarCalculator.h in Headers */,
+				B07B4600046D9F1E42BE6C88A37F1CFF /* FSCalendarCell.h in Headers */,
+				A9293CF5203F1BACF05F370D3D6657D8 /* FSCalendarCollectionView.h in Headers */,
+				55340BCF33B8C4960B97749F41A92A5B /* FSCalendarCollectionViewLayout.h in Headers */,
+				D990ACDD9A1D098917CB7112AF4F18BF /* FSCalendarConstants.h in Headers */,
+				05F532FA152DD2270DBAC7A0C1F2D3D1 /* FSCalendarDelegationFactory.h in Headers */,
+				76C6A570CB4746211EE6998BDAB9A027 /* FSCalendarDelegationProxy.h in Headers */,
+				E1AC711057871AC3DED7475E3BAA7FBE /* FSCalendarDynamicHeader.h in Headers */,
+				000D44DCEB008B41B0613BF7E66BFEF3 /* FSCalendarExtensions.h in Headers */,
+				AC68D671040EAFFCA2EC112958ED97BC /* FSCalendarHeaderView.h in Headers */,
+				CE5010C94EC344848F19B4FFF097B77B /* FSCalendarSeparatorDecorationView.h in Headers */,
+				434C75A4A2159467ACB996A3FD15441C /* FSCalendarStickyHeader.h in Headers */,
+				F07ADDF878459E91D34D6AB2A07E07B0 /* FSCalendarTransitionCoordinator.h in Headers */,
+				C057F57EB4E7EB71F014F2D57D184B53 /* FSCalendarWeekdayView.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E4F5445E7FD8F7CD31DB761BEB0E069E /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0CD600DEF12E158386A3B925634E21D /* DPOTPView-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		13285D54682BEAD805960F9E6EEB9949 /* FSCalendar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C3E9C95E8066750064CF48B33D6DA2C5 /* Build configuration list for PBXNativeTarget "FSCalendar" */;
+			buildPhases = (
+				DBF42DBC9CB7B5ACB8B982844E204181 /* Headers */,
+				94261AE97376F7BD88DBD32506AD24B1 /* Sources */,
+				BD24804345EC3B68AFEEB5B23C59EF73 /* Frameworks */,
+				EC364E055C3992329ECF986460D7B917 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FSCalendar;
+			productName = FSCalendar;
+			productReference = 95209B8BB966524BC76543F99C75F5FE /* FSCalendar */;
+			productType = "com.apple.product-type.framework";
+		};
+		46FA1E1D7ABC29B96888E2D9085D474F /* MBCircularProgressBar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3ECAFD6952D8314B8EF8AAA175B76279 /* Build configuration list for PBXNativeTarget "MBCircularProgressBar" */;
+			buildPhases = (
+				44F80B879D2010B178D16C0910045066 /* Headers */,
+				87293300DA5B4D9622259F7463E29C99 /* Sources */,
+				8FBBA9494838D7E009C58F8B6BF8B8FC /* Frameworks */,
+				C2A2CFA4027703D1743C4880EFDE5B53 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				294E82A8184728DA337E632351B7551A /* PBXTargetDependency */,
+			);
+			name = MBCircularProgressBar;
+			productName = MBCircularProgressBar;
+			productReference = 640B2CA36D53D84D0129B12A7FAC2E0B /* MBCircularProgressBar */;
+			productType = "com.apple.product-type.framework";
+		};
+		4B730400C1B65202BFB836939BEA1EB7 /* DPOTPView */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA76226C59BE6FA629847B0D6163D1E9 /* Build configuration list for PBXNativeTarget "DPOTPView" */;
+			buildPhases = (
+				E4F5445E7FD8F7CD31DB761BEB0E069E /* Headers */,
+				6558189E7AEE86C7A16D97D1FD88D158 /* Sources */,
+				4C765D70935D467A3FCB68DDB4838E94 /* Frameworks */,
+				3523907D3F892B7DAE4CFEA736B4B0AD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DPOTPView;
+			productName = DPOTPView;
+			productReference = D6284A68390D2FC2B558D9B2B3EE8C67 /* DPOTPView */;
+			productType = "com.apple.product-type.framework";
+		};
+		8BA5E348E64AFAB335EC680A67122E64 /* MBCircularProgressBar-MBCircularProgressBar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A0EF46EC58529239E707D0B02A891CC3 /* Build configuration list for PBXNativeTarget "MBCircularProgressBar-MBCircularProgressBar" */;
+			buildPhases = (
+				765FF36C1DF06B8EDDECB5294BFBBD40 /* Sources */,
+				396A43129C9F6D148ED6ACDE630E28F2 /* Frameworks */,
+				127E0C199A270640484E00AD5EAC3DA0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "MBCircularProgressBar-MBCircularProgressBar";
+			productName = MBCircularProgressBar;
+			productReference = 7CB12AE789452060456EBCEC68360820 /* MBCircularProgressBar-MBCircularProgressBar */;
+			productType = "com.apple.product-type.bundle";
+		};
+		D0BC732758D0529BE700582A4F312BDA /* Pods-AMSApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 33318EFF63F196DE51EE0080E41474D3 /* Build configuration list for PBXNativeTarget "Pods-AMSApp" */;
+			buildPhases = (
+				942A8198F3EFCAB8D31A31CEC364A3E3 /* Headers */,
+				638347CAB0A9DA94C6C79EAB217287E4 /* Sources */,
+				98306141631184489CBBC56BFB11AA1B /* Frameworks */,
+				E6C3B1F76403AE64662A693A174825A4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D19E2723AA0E2E0F02A98760EF286980 /* PBXTargetDependency */,
+				935993DF75ED072BA06E83C60AEF207E /* PBXTargetDependency */,
+				406D0FCB3B00F4B1BDFA47065FA71ECB /* PBXTargetDependency */,
+			);
+			name = "Pods-AMSApp";
+			productName = Pods_AMSApp;
+			productReference = 64A9FABB27CD50E6A46B6953844CF009 /* Pods-AMSApp */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 54E1BAC91BC6B3DF7B1BA817588137D7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4B730400C1B65202BFB836939BEA1EB7 /* DPOTPView */,
+				13285D54682BEAD805960F9E6EEB9949 /* FSCalendar */,
+				46FA1E1D7ABC29B96888E2D9085D474F /* MBCircularProgressBar */,
+				8BA5E348E64AFAB335EC680A67122E64 /* MBCircularProgressBar-MBCircularProgressBar */,
+				D0BC732758D0529BE700582A4F312BDA /* Pods-AMSApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		127E0C199A270640484E00AD5EAC3DA0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F976BBE253E8980BD168712123B081BE /* example.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3523907D3F892B7DAE4CFEA736B4B0AD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C2A2CFA4027703D1743C4880EFDE5B53 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D47C2B3115D5C23522BDAE95C0662EF6 /* MBCircularProgressBar-MBCircularProgressBar in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6C3B1F76403AE64662A693A174825A4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EC364E055C3992329ECF986460D7B917 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		638347CAB0A9DA94C6C79EAB217287E4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A3E1F61E0B1AB2178EA93EC2F6118B7 /* Pods-AMSApp-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6558189E7AEE86C7A16D97D1FD88D158 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4FA50E40F1262F5FEC012B9885BF1A8D /* DPOTPView.swift in Sources */,
+				81A75502A6D6F196AF52BF0DCB307E6E /* DPOTPView-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		765FF36C1DF06B8EDDECB5294BFBBD40 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		87293300DA5B4D9622259F7463E29C99 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1E2BFAD03398629275B8DBBC76EB4594 /* MBCircularProgressBar-dummy.m in Sources */,
+				1954877704153796ACE10675B00AE066 /* MBCircularProgressBarLayer.m in Sources */,
+				5091A5C74A855086B523F81ACECFC601 /* MBCircularProgressBarView.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		94261AE97376F7BD88DBD32506AD24B1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1F814B1D345A50C8073F02515A60CBE5 /* FSCalendar.m in Sources */,
+				8A9C98027E0181EC52FD12DD4BDAA648 /* FSCalendar-dummy.m in Sources */,
+				ED52AD75E46E9BB7ABAEAAB5334E8211 /* FSCalendarAppearance.m in Sources */,
+				9D9D79F99B4934D22339D9DDBA85525A /* FSCalendarCalculator.m in Sources */,
+				DB2714819C59E6421008EECDD1DB900C /* FSCalendarCell.m in Sources */,
+				D66A459B1E401B4074ED72B9E442AD10 /* FSCalendarCollectionView.m in Sources */,
+				BE7EE18E8BF27B122EB6CCB7D35979C3 /* FSCalendarCollectionViewLayout.m in Sources */,
+				CD9B78344B55D3C7D125577D06E81C6D /* FSCalendarConstants.m in Sources */,
+				500F7E75C1E816A4B895B24EDFA798B5 /* FSCalendarDelegationFactory.m in Sources */,
+				D7AF879DFC54E0D515F873E9C4C36F45 /* FSCalendarDelegationProxy.m in Sources */,
+				FB5F54FE6958D1EE67D0099F17E21D2D /* FSCalendarExtensions.m in Sources */,
+				B0EC58D666D6CE0B2A29596F279D3571 /* FSCalendarHeaderView.m in Sources */,
+				E40FC0107AA1F6ABD26F7BA882CDC66C /* FSCalendarSeparatorDecorationView.m in Sources */,
+				669B397432BC4DB6879567D7DB7D8E01 /* FSCalendarStickyHeader.m in Sources */,
+				C1EE81D3AFAB3940E34E0F82DE12C05D /* FSCalendarTransitionCoordinator.m in Sources */,
+				5A5494E908F98A08CE83634935C630C6 /* FSCalendarWeekdayView.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		294E82A8184728DA337E632351B7551A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "MBCircularProgressBar-MBCircularProgressBar";
+			target = 8BA5E348E64AFAB335EC680A67122E64 /* MBCircularProgressBar-MBCircularProgressBar */;
+			targetProxy = 26F1E80D6E8CAFDA3D1F7A1F50B11FB3 /* PBXContainerItemProxy */;
+		};
+		406D0FCB3B00F4B1BDFA47065FA71ECB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MBCircularProgressBar;
+			target = 46FA1E1D7ABC29B96888E2D9085D474F /* MBCircularProgressBar */;
+			targetProxy = 1B8497CD505E53663BC6BE35C568D7BA /* PBXContainerItemProxy */;
+		};
+		935993DF75ED072BA06E83C60AEF207E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = FSCalendar;
+			target = 13285D54682BEAD805960F9E6EEB9949 /* FSCalendar */;
+			targetProxy = 577D7555DD8CA95708C3AE6C6012B3AA /* PBXContainerItemProxy */;
+		};
+		D19E2723AA0E2E0F02A98760EF286980 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = DPOTPView;
+			target = 4B730400C1B65202BFB836939BEA1EB7 /* DPOTPView */;
+			targetProxy = 667FAC92F187393CAA545B164E569000 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1264189D5F20E7E76F8DFC635FE98D99 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4B9D891AA3375F3FF8DC82057F43A743 /* MBCircularProgressBar.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/MBCircularProgressBar";
+				IBSC_MODULE = MBCircularProgressBar;
+				INFOPLIST_FILE = "Target Support Files/MBCircularProgressBar/ResourceBundle-MBCircularProgressBar-MBCircularProgressBar-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = MBCircularProgressBar;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		23ABAE62D2431F4A0E1BD8082BB4639F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 19C669D141B514796B8160198B43165B /* DPOTPView.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/DPOTPView/DPOTPView-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/DPOTPView/DPOTPView-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/DPOTPView/DPOTPView.modulemap";
+				PRODUCT_MODULE_NAME = DPOTPView;
+				PRODUCT_NAME = DPOTPView;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		46EE72EE1C101A08E984AE2A001256FB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 360C7F114138155B31B34C7D1E752C78 /* Pods-AMSApp.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-AMSApp/Pods-AMSApp-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-AMSApp/Pods-AMSApp.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		49D4C620EEED8666C8C00323214E7D8A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E82AF6467EF85C8E4E810EA1C5000BEF /* DPOTPView.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/DPOTPView/DPOTPView-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/DPOTPView/DPOTPView-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/DPOTPView/DPOTPView.modulemap";
+				PRODUCT_MODULE_NAME = DPOTPView;
+				PRODUCT_NAME = DPOTPView;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		5DCAF4992DA22D8D72AEC665C9ED778E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A5E956D1EFAA80992650D5B41FDBEFEB /* FSCalendar.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/FSCalendar/FSCalendar-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/FSCalendar/FSCalendar-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/FSCalendar/FSCalendar.modulemap";
+				PRODUCT_MODULE_NAME = FSCalendar;
+				PRODUCT_NAME = FSCalendar;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		8DE5143C03248BB6CD542DE3963D6F3A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		9E406C6AAF85E580207CD97B0044DEAB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		B60AB1DF4DE07132BCF01DA1F0EA7D2B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4B9D891AA3375F3FF8DC82057F43A743 /* MBCircularProgressBar.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/MBCircularProgressBar/MBCircularProgressBar-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/MBCircularProgressBar/MBCircularProgressBar-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/MBCircularProgressBar/MBCircularProgressBar.modulemap";
+				PRODUCT_MODULE_NAME = MBCircularProgressBar;
+				PRODUCT_NAME = MBCircularProgressBar;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		B78539ED44FB733DB816CAB29B4CDD62 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 319EA2405FF18B415FFC0FFF3B780C4C /* FSCalendar.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/FSCalendar/FSCalendar-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/FSCalendar/FSCalendar-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/FSCalendar/FSCalendar.modulemap";
+				PRODUCT_MODULE_NAME = FSCalendar;
+				PRODUCT_NAME = FSCalendar;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		C1CE64BD1DDEDB07DEB006DA67405F7B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C8D979827ECDC6EA4646A614465B50FD /* MBCircularProgressBar.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/MBCircularProgressBar";
+				IBSC_MODULE = MBCircularProgressBar;
+				INFOPLIST_FILE = "Target Support Files/MBCircularProgressBar/ResourceBundle-MBCircularProgressBar-MBCircularProgressBar-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = MBCircularProgressBar;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		C1F4DF6AC93291FBAD014DB173C742DC /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 53C0791B97BECDC7DC2A21517DB44FC3 /* Pods-AMSApp.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-AMSApp/Pods-AMSApp-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-AMSApp/Pods-AMSApp.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		D7FBC9A0A0A0044C42CB56C4F6E98E54 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C8D979827ECDC6EA4646A614465B50FD /* MBCircularProgressBar.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/MBCircularProgressBar/MBCircularProgressBar-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/MBCircularProgressBar/MBCircularProgressBar-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/MBCircularProgressBar/MBCircularProgressBar.modulemap";
+				PRODUCT_MODULE_NAME = MBCircularProgressBar;
+				PRODUCT_NAME = MBCircularProgressBar;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		33318EFF63F196DE51EE0080E41474D3 /* Build configuration list for PBXNativeTarget "Pods-AMSApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				46EE72EE1C101A08E984AE2A001256FB /* Debug */,
+				C1F4DF6AC93291FBAD014DB173C742DC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3ECAFD6952D8314B8EF8AAA175B76279 /* Build configuration list for PBXNativeTarget "MBCircularProgressBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B60AB1DF4DE07132BCF01DA1F0EA7D2B /* Debug */,
+				D7FBC9A0A0A0044C42CB56C4F6E98E54 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8DE5143C03248BB6CD542DE3963D6F3A /* Debug */,
+				9E406C6AAF85E580207CD97B0044DEAB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A0EF46EC58529239E707D0B02A891CC3 /* Build configuration list for PBXNativeTarget "MBCircularProgressBar-MBCircularProgressBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1264189D5F20E7E76F8DFC635FE98D99 /* Debug */,
+				C1CE64BD1DDEDB07DEB006DA67405F7B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA76226C59BE6FA629847B0D6163D1E9 /* Build configuration list for PBXNativeTarget "DPOTPView" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				23ABAE62D2431F4A0E1BD8082BB4639F /* Debug */,
+				49D4C620EEED8666C8C00323214E7D8A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C3E9C95E8066750064CF48B33D6DA2C5 /* Build configuration list for PBXNativeTarget "FSCalendar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5DCAF4992DA22D8D72AEC665C9ED778E /* Debug */,
+				B78539ED44FB733DB816CAB29B4CDD62 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}
